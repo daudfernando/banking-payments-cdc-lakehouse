@@ -18,7 +18,7 @@ Technical status and user approval are separate. Do not create PASS reports for 
 | C05 | SQL Shed source-grain Silver enrichment beside C04 CDC state | Complete row preservation, join and currency lineage, lifecycle warning, replay checks | MANUAL_REQUIRED / cloud run pending |
 | C06 | Gold dimensional data products | Fact grain, dimension joins, aggregate correctness | MANUAL_REQUIRED / cloud run pending |
 | C07 | Data quality, quarantine, reconciliation, observability | Invalid-fixture detection, residual checks, metric lineage | MANUAL_REQUIRED / local audit passed, cloud lineage pending |
-| C08 | Orchestration, governance, and CI/CD | Executed job/access/CI checks within available capabilities | MANUAL_REQUIRED / local workflow checks passed, cloud and GitHub runs pending |
+| C08 | Orchestration, governance, and CI/CD | Executed job/access/CI checks within available capabilities | MANUAL_REQUIRED / hosted GitHub Actions passed; Lakeflow and access checks pending |
 | C09 | Baseline, recovery, and measured optimization | Comparable runtime evidence and controlled recovery tests | MANUAL_REQUIRED / local five-run baseline and replay passed, Delta recovery pending |
 | C10 | Reliability Control Tower and portfolio evidence | Dashboard traceability, measured KPI report, honest skill mapping | MANUAL_REQUIRED / local dashboard and evidence tests passed, live cloud monitoring pending |
 

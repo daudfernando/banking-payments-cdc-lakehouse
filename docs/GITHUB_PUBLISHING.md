@@ -1,6 +1,6 @@
 # GitHub publishing guide
 
-This portfolio is tracked in Git. The first public upload of C00-C10 was explicitly authorized on 2026-12-05. A successful hosted workflow run and Databricks execution must be recorded separately from local checks.
+This portfolio is tracked in Git. The first public upload of C00-C10 was explicitly authorized on 2026-12-05. [Hosted workflow run 47470660643](https://github.com/daudfernando/banking-payments-cdc-lakehouse/actions/runs/47470660643) passed after a pip cache path correction. Databricks execution must be recorded separately from local and hosted CI checks.
 
 Repository: [daudfernando/banking-payments-cdc-lakehouse](https://github.com/daudfernando/banking-payments-cdc-lakehouse). The first release includes the complete local implementation, checkpoint reports, source code, tests, public-source profiling evidence, and the architecture assets.
 
@@ -42,7 +42,7 @@ git log -1 --oneline
 gh run list --limit 5
 ```
 
-The workflow in `.github/workflows/ci.yml` will need a successful hosted run before CI can be described as verified. Its steps download public inputs, regenerate the deterministic fixture, run tests and local audits, and build the offline dashboard. It does not execute Databricks Spark/Delta or create paid resources.
+The workflow in `.github/workflows/ci.yml` has a successful hosted run. Its steps download public inputs, regenerate the deterministic fixture, run tests and local audits, and build the offline dashboard. It does not execute Databricks Spark/Delta or create paid resources.
 
 ## Portfolio wording
 
