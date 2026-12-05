@@ -1,0 +1,1 @@
+"""Gold dimensional data products."""

@@ -1,0 +1,12 @@
+﻿PASS: Required foundation files are nonempty
+PASS: Checkpoint template has all required sections
+PASS: C00 report has all required sections
+PASS: C00 technical status uses an allowed value
+PASS: Roadmap identifies C00 through C10
+PASS: Approval and cost boundaries are explicit
+PASS: Metrics remain targets with baseline protocol
+PASS: Recruiter mapping distinguishes unimplemented work
+FAIL: Local Markdown file links resolve
+PASS: C00 scope excludes pipeline implementation
+Missing link: docs/checkpoints/C00.md: evidence/C00-validation.txt
+Foundation validation: 9/10 checks passed.

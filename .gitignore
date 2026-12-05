@@ -1,0 +1,34 @@
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+.aws/
+.databrickscfg
+credentials*.json
+*.pem
+*.key
+
+# Python environment and generated caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Future local runtime data; tracked evidence belongs under docs/checkpoints/evidence/
+data/
+/checkpoints/
+.databricks/
+spark-warehouse/
+metastore_db/
+derby.log
+artifacts/
+logs/
+
+# Editor and operating-system files
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

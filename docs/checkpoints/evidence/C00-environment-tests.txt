@@ -1,0 +1,8 @@
+test_auth_values_are_not_emitted_and_presence_does_not_prove_access (test_check_environment.EnvironmentAuditTests.test_auth_values_are_not_emitted_and_presence_does_not_prove_access) ... ok
+test_default_audit_does_not_create_a_virtual_environment (test_check_environment.EnvironmentAuditTests.test_default_audit_does_not_create_a_virtual_environment) ... ok
+test_missing_executables_produce_matrix_instead_of_crashing (test_check_environment.EnvironmentAuditTests.test_missing_executables_produce_matrix_instead_of_crashing) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.419s
+
+OK

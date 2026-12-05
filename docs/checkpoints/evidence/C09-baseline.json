@@ -1,0 +1,60 @@
+{
+  "baseline_event_count": 60,
+  "delta_record_count": 76,
+  "environment": "local_windows_python_reference_model",
+  "final_current_count": 60,
+  "final_history_count": 130,
+  "final_history_sha256": "f420f114c897951b61a4ab9cc53f31235e282749df46b80f64cd0f2d9feeac4a",
+  "final_quarantine_count": 6,
+  "final_quarantine_sha256": "98e30a7dcb62d2f84113678f003def58add1873ba909a24ae3a316b9fb5753be",
+  "final_state_sha256": "3fe57351139b6d57631902f607bfd363ca5ac2c542df7b335e57471ea4ee4e08",
+  "invalid_input_sha256": "f2fe9ab77d630c2caba38fbf6384d6ea6122ccadbb24334a65abe553ccfa6550",
+  "median_baseline_setup_ms": 1.0737,
+  "median_full_rebuild_ms": 2.5067,
+  "median_incremental_delta_ms": 1.7446,
+  "median_incremental_end_to_end_ms": 2.8183,
+  "observed_at_utc": "2026-11-29T06:37:56.207306+00:00",
+  "raw_durations_ms": [
+    {
+      "baseline_setup_ms": 1.0737,
+      "full_rebuild_ms": 2.5067,
+      "incremental_delta_ms": 1.7446,
+      "incremental_end_to_end_ms": 2.8183,
+      "run": 1
+    },
+    {
+      "baseline_setup_ms": 1.0443,
+      "full_rebuild_ms": 2.2974,
+      "incremental_delta_ms": 1.724,
+      "incremental_end_to_end_ms": 2.7683,
+      "run": 2
+    },
+    {
+      "baseline_setup_ms": 1.4527,
+      "full_rebuild_ms": 2.7175,
+      "incremental_delta_ms": 1.7583,
+      "incremental_end_to_end_ms": 3.2110000000000003,
+      "run": 3
+    },
+    {
+      "baseline_setup_ms": 1.0698,
+      "full_rebuild_ms": 2.2838,
+      "incremental_delta_ms": 1.7077,
+      "incremental_end_to_end_ms": 2.7775,
+      "run": 4
+    },
+    {
+      "baseline_setup_ms": 1.0828,
+      "full_rebuild_ms": 2.5133,
+      "incremental_delta_ms": 1.81,
+      "incremental_end_to_end_ms": 2.8928000000000003,
+      "run": 5
+    }
+  ],
+  "recovery_matches_uninterrupted": true,
+  "replay_half_new_history": 0,
+  "replay_half_state_changes": 0,
+  "status": "LOCAL_RECOVERY_PASS",
+  "timing_scope": "in-memory Python reducer only; excludes source read, Spark, Delta, network, and Gold visibility",
+  "valid_input_sha256": "000432acb0fa84be811020a4391bb0b799689af8c85d7b2e6e088f1e9e94563b"
+}

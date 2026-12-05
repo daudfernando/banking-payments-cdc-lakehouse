@@ -1,0 +1,169 @@
+﻿{
+  "observed_at_utc": "2026-11-23T12:46:15.786534+00:00",
+  "environment": "local",
+  "platform": "Windows",
+  "workspace": "C:\\3 - Career Transition\\banking-payments-cdc-lakehouse",
+  "audit_completed": true,
+  "checkpoint_status": "MANUAL_REQUIRED",
+  "exit_code_meaning": "0 = audit completed, not checkpoint PASS; 1 = audit failed to complete",
+  "network_requests_made": false,
+  "checks": [
+    {
+      "capability": "Python interpreter",
+      "status": "AVAILABLE",
+      "observation": {
+        "version": "3.14.5",
+        "executable": "C:\\Users\\Daud1\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "scope": "C00 standard-library tools only; Spark/SDK compatibility not established"
+      }
+    },
+    {
+      "capability": "pip",
+      "status": "AVAILABLE",
+      "observation": {
+        "version": "26.1.1",
+        "exit_code": 0
+      }
+    },
+    {
+      "capability": "venv module",
+      "status": "AVAILABLE",
+      "observation": "Module discovery only; temporary creation tested separately when requested"
+    },
+    {
+      "capability": "Project virtual environment",
+      "status": "LIMITED",
+      "observation": {
+        "detected_directories": [],
+        "current_interpreter_is_venv": false,
+        "note": "No persistent environment is created by this audit"
+      }
+    },
+    {
+      "capability": "Temporary venv execution",
+      "status": "AVAILABLE",
+      "observation": {
+        "create_exit_code": 0,
+        "interpreter_exit_code": 0,
+        "isolated": true,
+        "pip_exit_code": 0,
+        "temporary_directory_removed": true,
+        "passed": true
+      }
+    },
+    {
+      "capability": "Git executable",
+      "status": "AVAILABLE",
+      "observation": {
+        "version": "2.53.0.windows.1",
+        "exit_code": 0
+      }
+    },
+    {
+      "capability": "Project Git repository",
+      "status": "LIMITED",
+      "observation": {
+        "rev_parse_exit_code": 128,
+        "root_matches_project": false,
+        "git_marker_present": false,
+        "note": "No init, remote access, commit, push, or merge performed"
+      }
+    },
+    {
+      "capability": "Repository foundation",
+      "status": "AVAILABLE",
+      "observation": {
+        "required_file_count": 12,
+        "missing": [],
+        "top_level_entries": [
+          ".gitignore",
+          "AGENTS.md",
+          "README.md",
+          "docs",
+          "scripts"
+        ]
+      }
+    },
+    {
+      "capability": "Databricks CLI installation",
+      "status": "BLOCKED",
+      "observation": {
+        "found_on_path": false,
+        "version": null,
+        "version_exit_code": null
+      }
+    },
+    {
+      "capability": "Databricks SDK installation",
+      "status": "BLOCKED",
+      "observation": {
+        "version": null,
+        "scope": "Current Python environment only"
+      }
+    },
+    {
+      "capability": "Local Databricks authentication hints",
+      "status": "BLOCKED",
+      "observation": {
+        "environment_presence": {
+          "DATABRICKS_HOST": false,
+          "DATABRICKS_TOKEN": false,
+          "DATABRICKS_CLIENT_ID": false,
+          "DATABRICKS_CLIENT_SECRET": false,
+          "DATABRICKS_AUTH_TYPE": false,
+          "DATABRICKS_CONFIG_PROFILE": false,
+          "DATABRICKS_CONFIG_FILE": false
+        },
+        "config_file_present": false,
+        "standard_oauth_cache_present": false,
+        "note": "Presence is not authentication validity; other credential stores and browser login not inspected"
+      }
+    },
+    {
+      "capability": "Databricks CLI authenticated request",
+      "status": "NOT_TESTED",
+      "observation": "Manual evidence required; no cloud request made"
+    },
+    {
+      "capability": "Databricks SDK authenticated request",
+      "status": "NOT_TESTED",
+      "observation": "Manual evidence required; no cloud request made"
+    },
+    {
+      "capability": "Free Edition workspace login",
+      "status": "NOT_TESTED",
+      "observation": "Manual evidence required; no cloud request made"
+    },
+    {
+      "capability": "Notebook Spark range count",
+      "status": "NOT_TESTED",
+      "observation": "Manual evidence required; no cloud request made"
+    },
+    {
+      "capability": "Current catalog and schema SQL",
+      "status": "NOT_TESTED",
+      "observation": "Manual evidence required; no cloud request made"
+    },
+    {
+      "capability": "Unity Catalog schema and managed volume",
+      "status": "NOT_TESTED",
+      "observation": "Manual evidence required; no cloud request made"
+    },
+    {
+      "capability": "SQL Editor query execution",
+      "status": "NOT_TESTED",
+      "observation": "Manual evidence required; no cloud request made"
+    },
+    {
+      "capability": "Lakeflow Jobs execution",
+      "status": "NOT_TESTED",
+      "observation": "Manual evidence required; no cloud request made"
+    }
+  ],
+  "status_counts": {
+    "AVAILABLE": 6,
+    "LIMITED": 2,
+    "BLOCKED": 3,
+    "NOT_TESTED": 8
+  }
+}

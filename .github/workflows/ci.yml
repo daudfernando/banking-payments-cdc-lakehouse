@@ -1,0 +1,36 @@
+name: Banking lakehouse checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  local-contracts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install test dependencies
+        run: python -m pip install -r requirements-ci.txt
+      - name: Download and profile public SQL Shed source
+        run: python ingestion/sqlshed_loader.py --download
+      - name: Reproduce deterministic CDC fixture
+        run: python ingestion/transaction_generator.py
+      - name: Run repository tests
+        run: python -B -m unittest discover -s tests -v
+      - name: Run environment audit tests
+        run: python -B -m unittest discover -s scripts -p test_check_environment.py -v
+      - name: Validate project documentation
+        run: python scripts/validate_foundation.py
+      - name: Run local reliability audit
+        run: python -B scripts/audit_reliability.py
+      - name: Run local recovery benchmark
+        run: python -B scripts/benchmark_recovery.py
+      - name: Build offline evidence dashboard
+        run: python -B scripts/build_control_tower.py

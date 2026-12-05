@@ -1,0 +1,1153 @@
+{
+  "event_count": 130,
+  "event_file": "transaction_events_seed-20261124_n-130_000432acb0fa84be.jsonl",
+  "event_sha256": "000432acb0fa84be811020a4391bb0b799689af8c85d7b2e6e088f1e9e94563b",
+  "expected_states": [
+    {
+      "account_id": 13499,
+      "customer_id": 35,
+      "event_ids": [
+        "4c515f7a-6518-52e2-8b49-00852173b283"
+      ],
+      "expected_state": {
+        "amount": "184.28",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 1,
+        "status": "CREATED"
+      },
+      "scenario_id": "payment_created-001",
+      "scenario_type": "PAYMENT_CREATED",
+      "transaction_id": "7ab5ae9a-c6d8-5e86-8540-dde34fb315a8"
+    },
+    {
+      "account_id": 2840,
+      "customer_id": 60,
+      "event_ids": [
+        "a840c995-4b06-5eb3-9dee-d311cf3331ff",
+        "4198f627-ce64-56c0-a67c-8162884695f9"
+      ],
+      "expected_state": {
+        "amount": "669.05",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "payment_updated-001",
+      "scenario_type": "PAYMENT_UPDATED",
+      "transaction_id": "f079f163-de30-5c3b-ba53-ca2ac38c2227"
+    },
+    {
+      "account_id": 11065,
+      "customer_id": 77,
+      "event_ids": [
+        "8fa85ee5-93eb-5387-ae80-3ba0b12c5a2c",
+        "c13527f7-c2a6-585a-8220-6c1cc3abf80a"
+      ],
+      "expected_state": {
+        "amount": "440.37",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "REVERSED"
+      },
+      "scenario_id": "payment_reversed-001",
+      "scenario_type": "PAYMENT_REVERSED",
+      "transaction_id": "7d4256fb-1eb4-5902-af71-c45e04c7190e"
+    },
+    {
+      "account_id": 57,
+      "customer_id": 6713,
+      "event_ids": [
+        "b7f1da03-539e-58e6-83b3-8fb51ebf17e3",
+        "6d75bb55-7796-57b7-9bc6-efdccb562937"
+      ],
+      "expected_state": {
+        "amount": "40.71",
+        "exists": false,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "DELETED"
+      },
+      "scenario_id": "payment_deleted-001",
+      "scenario_type": "PAYMENT_DELETED",
+      "transaction_id": "268363be-613d-5625-8707-b89a9b938ec1"
+    },
+    {
+      "account_id": 730,
+      "customer_id": 316,
+      "event_ids": [
+        "85ec761d-d939-50e9-b6df-2259a8cf835c",
+        "8d68e096-a459-5dca-8637-a3c64925482c",
+        "b5087d96-6585-578f-8d4c-bff176e46f4e"
+      ],
+      "expected_state": {
+        "amount": "403.08",
+        "exists": true,
+        "ignored_event_ids": [
+          "b5087d96-6585-578f-8d4c-bff176e46f4e"
+        ],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "duplicate_delivery-001",
+      "scenario_type": "DUPLICATE_DELIVERY",
+      "transaction_id": "ccb4d31b-6c95-5370-9452-c5aa818c92c5"
+    },
+    {
+      "account_id": 11013,
+      "customer_id": 37,
+      "event_ids": [
+        "85bc94e0-d9a1-5025-91da-40bebd4bcb6f",
+        "842f69a3-3cd9-597b-ac7a-e33d82d5396f",
+        "65fb1892-421f-51a7-a23a-ad3318da6656"
+      ],
+      "expected_state": {
+        "amount": "65.87",
+        "exists": true,
+        "ignored_event_ids": [
+          "65fb1892-421f-51a7-a23a-ad3318da6656"
+        ],
+        "last_event_sequence": 3,
+        "status": "UPDATED"
+      },
+      "scenario_id": "late_arriving_event-001",
+      "scenario_type": "LATE_ARRIVING_EVENT",
+      "transaction_id": "9682c9b4-4d8f-51ad-b940-4fa2a506dcf8"
+    },
+    {
+      "account_id": 13053,
+      "customer_id": 1,
+      "event_ids": [
+        "a24ec3f7-8e15-5fc6-951e-3ff2fd70deb6"
+      ],
+      "expected_state": {
+        "amount": "200.06",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 1,
+        "status": "CREATED"
+      },
+      "scenario_id": "payment_created-002",
+      "scenario_type": "PAYMENT_CREATED",
+      "transaction_id": "d4af715e-2335-51c3-9336-6b04caf891dd"
+    },
+    {
+      "account_id": 11331,
+      "customer_id": 300,
+      "event_ids": [
+        "e505d413-4e4d-5759-b573-763391e54fa9",
+        "7e70cc00-8b09-5eea-968e-51bc93159211"
+      ],
+      "expected_state": {
+        "amount": "43.83",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "payment_updated-002",
+      "scenario_type": "PAYMENT_UPDATED",
+      "transaction_id": "adb6c6d4-1daa-5803-8a91-7cebd2cdafaf"
+    },
+    {
+      "account_id": 2258,
+      "customer_id": 2,
+      "event_ids": [
+        "7d0f44e7-8dfb-5490-814a-ecf8eafc9954",
+        "1e859b46-0eea-5ef5-add8-344de8a3abf4"
+      ],
+      "expected_state": {
+        "amount": "373.36",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "REVERSED"
+      },
+      "scenario_id": "payment_reversed-002",
+      "scenario_type": "PAYMENT_REVERSED",
+      "transaction_id": "9b0e50a5-da9e-549f-9847-ee7978756f98"
+    },
+    {
+      "account_id": 9930,
+      "customer_id": 274,
+      "event_ids": [
+        "6f9324a1-8c5d-5478-bc96-7f3f0a2a764c",
+        "2d5228c9-a335-55bd-afbb-61a33deae88e"
+      ],
+      "expected_state": {
+        "amount": "678.60",
+        "exists": false,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "DELETED"
+      },
+      "scenario_id": "payment_deleted-002",
+      "scenario_type": "PAYMENT_DELETED",
+      "transaction_id": "3e5feaf1-a67b-5d55-a1ed-6200260c5d53"
+    },
+    {
+      "account_id": 7622,
+      "customer_id": 74,
+      "event_ids": [
+        "734daa8b-4ebd-5ac0-a566-fbb391f3b38b",
+        "af7da16e-829f-536b-bdd8-185697cd7fa3",
+        "906ff603-908b-5fdc-8ec3-faf9e20a66c0"
+      ],
+      "expected_state": {
+        "amount": "620.15",
+        "exists": true,
+        "ignored_event_ids": [
+          "906ff603-908b-5fdc-8ec3-faf9e20a66c0"
+        ],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "duplicate_delivery-002",
+      "scenario_type": "DUPLICATE_DELIVERY",
+      "transaction_id": "1594f1ba-2fb2-509a-99aa-9fea302ac204"
+    },
+    {
+      "account_id": 8022,
+      "customer_id": 2,
+      "event_ids": [
+        "b9c4538e-2652-54bf-9a5a-2d9783ca3029",
+        "309bc43d-1e0f-516c-aef9-a87b86cba3b3",
+        "84a3ac46-f6b3-51a7-ba23-79fbe0e8b448"
+      ],
+      "expected_state": {
+        "amount": "534.93",
+        "exists": true,
+        "ignored_event_ids": [
+          "84a3ac46-f6b3-51a7-ba23-79fbe0e8b448"
+        ],
+        "last_event_sequence": 3,
+        "status": "UPDATED"
+      },
+      "scenario_id": "late_arriving_event-002",
+      "scenario_type": "LATE_ARRIVING_EVENT",
+      "transaction_id": "8c6e09a3-b9c4-5f14-9543-6cf3e7188e45"
+    },
+    {
+      "account_id": 2666,
+      "customer_id": 65,
+      "event_ids": [
+        "69ef33f8-9a2d-50b4-ad03-ea0c8add0a02"
+      ],
+      "expected_state": {
+        "amount": "628.87",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 1,
+        "status": "CREATED"
+      },
+      "scenario_id": "payment_created-003",
+      "scenario_type": "PAYMENT_CREATED",
+      "transaction_id": "cc75cd63-154f-534c-90f6-f82714c687e5"
+    },
+    {
+      "account_id": 12449,
+      "customer_id": 1,
+      "event_ids": [
+        "228b79ba-62c1-5e8e-b957-d3d064896ad2",
+        "6c2a68f4-4fe0-5309-8e3c-ce024941acb4"
+      ],
+      "expected_state": {
+        "amount": "536.75",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "payment_updated-003",
+      "scenario_type": "PAYMENT_UPDATED",
+      "transaction_id": "40c0b8bf-e0e1-5d30-b932-1366054fe529"
+    },
+    {
+      "account_id": 7182,
+      "customer_id": 7574,
+      "event_ids": [
+        "ea45e11d-098f-5dfa-93db-73a80b655602",
+        "00b2404f-050e-5739-a8ef-11814354bed3"
+      ],
+      "expected_state": {
+        "amount": "967.46",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "REVERSED"
+      },
+      "scenario_id": "payment_reversed-003",
+      "scenario_type": "PAYMENT_REVERSED",
+      "transaction_id": "c05f4cec-c0b9-569b-9150-6670d4ae091f"
+    },
+    {
+      "account_id": 6956,
+      "customer_id": 1480,
+      "event_ids": [
+        "72172cd6-4728-597b-b124-e80342f3e1e7",
+        "ee6ec0ca-0ed3-5a4e-879a-3926756bad8b"
+      ],
+      "expected_state": {
+        "amount": "798.36",
+        "exists": false,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "DELETED"
+      },
+      "scenario_id": "payment_deleted-003",
+      "scenario_type": "PAYMENT_DELETED",
+      "transaction_id": "9840e32f-11ac-5e8d-a4eb-ad1258c0ebd5"
+    },
+    {
+      "account_id": 12724,
+      "customer_id": 37,
+      "event_ids": [
+        "984a936c-6c97-5504-a98c-7d8075ba42b6",
+        "0dbc4897-2a8b-5ecd-8280-1dd07e58408a",
+        "e23bb2b3-bbcb-59e6-b50a-025b14039696"
+      ],
+      "expected_state": {
+        "amount": "683.79",
+        "exists": true,
+        "ignored_event_ids": [
+          "e23bb2b3-bbcb-59e6-b50a-025b14039696"
+        ],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "duplicate_delivery-003",
+      "scenario_type": "DUPLICATE_DELIVERY",
+      "transaction_id": "528be3e4-e95e-53b9-8334-6c72c40f5dac"
+    },
+    {
+      "account_id": 13725,
+      "customer_id": 2,
+      "event_ids": [
+        "4cec7843-84ea-5aaa-a7cc-b8bb6b4e3dab",
+        "eed08b62-bdae-5c29-abcf-62232e02c366",
+        "6e6e8ccb-7b78-5f02-8f13-9a8edae7086b"
+      ],
+      "expected_state": {
+        "amount": "868.40",
+        "exists": true,
+        "ignored_event_ids": [
+          "6e6e8ccb-7b78-5f02-8f13-9a8edae7086b"
+        ],
+        "last_event_sequence": 3,
+        "status": "UPDATED"
+      },
+      "scenario_id": "late_arriving_event-003",
+      "scenario_type": "LATE_ARRIVING_EVENT",
+      "transaction_id": "c4ddc54d-32ab-5fdf-a740-4b07e177f597"
+    },
+    {
+      "account_id": 9316,
+      "customer_id": 576,
+      "event_ids": [
+        "72458be5-c0c4-509b-a8ed-a1ec3ec9b9f9"
+      ],
+      "expected_state": {
+        "amount": "561.53",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 1,
+        "status": "CREATED"
+      },
+      "scenario_id": "payment_created-004",
+      "scenario_type": "PAYMENT_CREATED",
+      "transaction_id": "5d420f57-790f-5c16-9ab7-c2295dfacc1e"
+    },
+    {
+      "account_id": 4036,
+      "customer_id": 4,
+      "event_ids": [
+        "cd54c800-5698-52b5-ad1e-433e664ca838",
+        "ee7e2bb4-4681-5520-a95e-eb8b0eae0eb1"
+      ],
+      "expected_state": {
+        "amount": "283.02",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "payment_updated-004",
+      "scenario_type": "PAYMENT_UPDATED",
+      "transaction_id": "22b47f1d-d5e7-5100-955b-0316cc6090f3"
+    },
+    {
+      "account_id": 1242,
+      "customer_id": 39,
+      "event_ids": [
+        "a6f2428a-e3d5-5131-a502-18442af79108",
+        "da7f3ce2-2510-5c9d-9bbb-247e15955768"
+      ],
+      "expected_state": {
+        "amount": "415.93",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "REVERSED"
+      },
+      "scenario_id": "payment_reversed-004",
+      "scenario_type": "PAYMENT_REVERSED",
+      "transaction_id": "eee5b35a-7001-55e9-a2b4-d7b15bd5a15c"
+    },
+    {
+      "account_id": 13096,
+      "customer_id": 1,
+      "event_ids": [
+        "c177169c-ac5f-5bd4-b570-15cf1585275f",
+        "f17806a9-7c1d-563e-87f8-b1f00774a076"
+      ],
+      "expected_state": {
+        "amount": "252.78",
+        "exists": false,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "DELETED"
+      },
+      "scenario_id": "payment_deleted-004",
+      "scenario_type": "PAYMENT_DELETED",
+      "transaction_id": "ce20ce63-b55f-5ef4-a60b-9a0819f82845"
+    },
+    {
+      "account_id": 11874,
+      "customer_id": 1751,
+      "event_ids": [
+        "f40af548-3576-5bcc-b04e-7d0c4f54f095",
+        "80475cb5-dd0c-5cfe-8e80-3598a679ff70",
+        "5f333a7a-b1d4-524d-8d8b-7412ed63a65b"
+      ],
+      "expected_state": {
+        "amount": "244.53",
+        "exists": true,
+        "ignored_event_ids": [
+          "5f333a7a-b1d4-524d-8d8b-7412ed63a65b"
+        ],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "duplicate_delivery-004",
+      "scenario_type": "DUPLICATE_DELIVERY",
+      "transaction_id": "e65741ee-ba18-51cb-b085-f445be6c2fb1"
+    },
+    {
+      "account_id": 18,
+      "customer_id": 67,
+      "event_ids": [
+        "9639d5f7-7df6-5f0e-a5e8-b0e1743239bf",
+        "83c7ee13-e10b-507d-a744-8dbc77e43543",
+        "fd1bbcd0-4a00-553c-9156-3104eacc5a60"
+      ],
+      "expected_state": {
+        "amount": "170.17",
+        "exists": true,
+        "ignored_event_ids": [
+          "fd1bbcd0-4a00-553c-9156-3104eacc5a60"
+        ],
+        "last_event_sequence": 3,
+        "status": "UPDATED"
+      },
+      "scenario_id": "late_arriving_event-004",
+      "scenario_type": "LATE_ARRIVING_EVENT",
+      "transaction_id": "a3fdeb77-cb3c-57cb-b6e6-90c3945a05ca"
+    },
+    {
+      "account_id": 9561,
+      "customer_id": 1307,
+      "event_ids": [
+        "b3d1d9a6-256f-51f1-9942-a9cf8e59c89f"
+      ],
+      "expected_state": {
+        "amount": "262.51",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 1,
+        "status": "CREATED"
+      },
+      "scenario_id": "payment_created-005",
+      "scenario_type": "PAYMENT_CREATED",
+      "transaction_id": "59891b0d-0dcb-5eb7-9c9a-33cff7215c49"
+    },
+    {
+      "account_id": 9204,
+      "customer_id": 71,
+      "event_ids": [
+        "81e61f38-77bd-5faa-a70f-1e5a16b8cd0a",
+        "a33d3659-2709-5699-a36d-e34f5a08c27f"
+      ],
+      "expected_state": {
+        "amount": "652.31",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "payment_updated-005",
+      "scenario_type": "PAYMENT_UPDATED",
+      "transaction_id": "9211eebe-d19c-5878-8518-e859d0bf8607"
+    },
+    {
+      "account_id": 947,
+      "customer_id": 35,
+      "event_ids": [
+        "459bd721-5a20-5a71-a006-010d53aaa872",
+        "bb29d266-e946-5d4a-ae6c-852266685355"
+      ],
+      "expected_state": {
+        "amount": "841.76",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "REVERSED"
+      },
+      "scenario_id": "payment_reversed-005",
+      "scenario_type": "PAYMENT_REVERSED",
+      "transaction_id": "c8959497-6b8c-5fae-baf0-349d491b784c"
+    },
+    {
+      "account_id": 2321,
+      "customer_id": 1189,
+      "event_ids": [
+        "c7483b1d-1b8f-5252-b0bd-51daf8809abb",
+        "d4fb1718-7a61-5188-a35b-ba53d20eb934"
+      ],
+      "expected_state": {
+        "amount": "521.60",
+        "exists": false,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "DELETED"
+      },
+      "scenario_id": "payment_deleted-005",
+      "scenario_type": "PAYMENT_DELETED",
+      "transaction_id": "1f87bcbc-d629-5755-b1a0-22ba357ad3bc"
+    },
+    {
+      "account_id": 10459,
+      "customer_id": 1724,
+      "event_ids": [
+        "d08663cc-9fa7-5495-86c6-9f6d31abd45c",
+        "d4cceb8e-5097-5d20-833b-f917fa203abf",
+        "e3b15c94-fed9-54df-a66a-3157a6147ec1"
+      ],
+      "expected_state": {
+        "amount": "261.60",
+        "exists": true,
+        "ignored_event_ids": [
+          "e3b15c94-fed9-54df-a66a-3157a6147ec1"
+        ],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "duplicate_delivery-005",
+      "scenario_type": "DUPLICATE_DELIVERY",
+      "transaction_id": "a62efce1-53d9-5001-8023-7244bc979a09"
+    },
+    {
+      "account_id": 7423,
+      "customer_id": 167,
+      "event_ids": [
+        "6e10cd98-a95d-58c9-9e13-03a352be1d63",
+        "cb8f9885-c248-5078-846e-1d14decdba94",
+        "10aa776f-1a5d-5b3c-ae04-9c794a6685c9"
+      ],
+      "expected_state": {
+        "amount": "979.21",
+        "exists": true,
+        "ignored_event_ids": [
+          "10aa776f-1a5d-5b3c-ae04-9c794a6685c9"
+        ],
+        "last_event_sequence": 3,
+        "status": "UPDATED"
+      },
+      "scenario_id": "late_arriving_event-005",
+      "scenario_type": "LATE_ARRIVING_EVENT",
+      "transaction_id": "6a1b387c-7517-52f8-9237-ca985c2e4b1a"
+    },
+    {
+      "account_id": 4776,
+      "customer_id": 140,
+      "event_ids": [
+        "2a41ac95-f9e7-57d4-ae05-4dce05f43e3b"
+      ],
+      "expected_state": {
+        "amount": "101.06",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 1,
+        "status": "CREATED"
+      },
+      "scenario_id": "payment_created-006",
+      "scenario_type": "PAYMENT_CREATED",
+      "transaction_id": "47de1cb6-a752-5789-8e47-5a2a79c1ef04"
+    },
+    {
+      "account_id": 445,
+      "customer_id": 103,
+      "event_ids": [
+        "38f849fa-b5f3-561a-970c-f98e9b5de7af",
+        "3bffc5e8-ebbd-53ba-a7df-4b6594936592"
+      ],
+      "expected_state": {
+        "amount": "554.08",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "payment_updated-006",
+      "scenario_type": "PAYMENT_UPDATED",
+      "transaction_id": "6c3845c2-ad7f-526a-a118-5ed1b6d1d8e0"
+    },
+    {
+      "account_id": 12396,
+      "customer_id": 45,
+      "event_ids": [
+        "f6ce1411-1fa0-552d-b578-979eac1b62b4",
+        "d371277e-e629-5771-907c-1392dd4d66a8"
+      ],
+      "expected_state": {
+        "amount": "219.36",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "REVERSED"
+      },
+      "scenario_id": "payment_reversed-006",
+      "scenario_type": "PAYMENT_REVERSED",
+      "transaction_id": "abf7fc23-a899-54d8-b9de-352f6ca07625"
+    },
+    {
+      "account_id": 12964,
+      "customer_id": 2,
+      "event_ids": [
+        "b28e410e-6d96-5d9d-81b9-e78fef5f6029",
+        "25d450ca-3512-5196-b1ea-79114a896e9b"
+      ],
+      "expected_state": {
+        "amount": "779.36",
+        "exists": false,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "DELETED"
+      },
+      "scenario_id": "payment_deleted-006",
+      "scenario_type": "PAYMENT_DELETED",
+      "transaction_id": "6267fa33-2842-5ee3-943e-f43ffb93c8b0"
+    },
+    {
+      "account_id": 11543,
+      "customer_id": 46,
+      "event_ids": [
+        "16f6a483-8cb6-59eb-ac95-074ca701f1fc",
+        "771125ef-1852-5b4d-8b5e-008e8aeb8e91",
+        "f410e5b0-b7ed-5709-a880-129a5d0a4392"
+      ],
+      "expected_state": {
+        "amount": "573.32",
+        "exists": true,
+        "ignored_event_ids": [
+          "f410e5b0-b7ed-5709-a880-129a5d0a4392"
+        ],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "duplicate_delivery-006",
+      "scenario_type": "DUPLICATE_DELIVERY",
+      "transaction_id": "baf94b04-25b3-588f-8223-7aad8a90d8f1"
+    },
+    {
+      "account_id": 8896,
+      "customer_id": 1,
+      "event_ids": [
+        "cfa6f329-a918-5885-91fc-8fc43684c8cd",
+        "3a756c4e-1706-5294-a659-04815c02066e",
+        "019a52e7-a71e-5952-96a8-17b9f078ae3c"
+      ],
+      "expected_state": {
+        "amount": "517.80",
+        "exists": true,
+        "ignored_event_ids": [
+          "019a52e7-a71e-5952-96a8-17b9f078ae3c"
+        ],
+        "last_event_sequence": 3,
+        "status": "UPDATED"
+      },
+      "scenario_id": "late_arriving_event-006",
+      "scenario_type": "LATE_ARRIVING_EVENT",
+      "transaction_id": "9351ed27-b0a8-56f9-ad76-aeda2fffa898"
+    },
+    {
+      "account_id": 5776,
+      "customer_id": 2,
+      "event_ids": [
+        "e86ef876-e024-518f-ad8e-9009d0bb4e70"
+      ],
+      "expected_state": {
+        "amount": "640.67",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 1,
+        "status": "CREATED"
+      },
+      "scenario_id": "payment_created-007",
+      "scenario_type": "PAYMENT_CREATED",
+      "transaction_id": "278d11a4-af7c-5999-b47f-09beb5a21f57"
+    },
+    {
+      "account_id": 9664,
+      "customer_id": 3002,
+      "event_ids": [
+        "1af668f3-d6e9-556f-b60a-e201c41bb8a4",
+        "e8ed86be-13af-580e-b43c-bad9222c31b7"
+      ],
+      "expected_state": {
+        "amount": "151.53",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "payment_updated-007",
+      "scenario_type": "PAYMENT_UPDATED",
+      "transaction_id": "1cd3d3e9-2443-5850-8f6c-9a5953e2ddd5"
+    },
+    {
+      "account_id": 4107,
+      "customer_id": 1,
+      "event_ids": [
+        "3db36a86-7f03-5cdb-a934-796fd95d6556",
+        "a0903385-9e9d-59e7-b8d6-81771aade8c0"
+      ],
+      "expected_state": {
+        "amount": "605.57",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "REVERSED"
+      },
+      "scenario_id": "payment_reversed-007",
+      "scenario_type": "PAYMENT_REVERSED",
+      "transaction_id": "bbe89ca5-3acc-52d6-9015-3c98618a4e00"
+    },
+    {
+      "account_id": 1189,
+      "customer_id": 6,
+      "event_ids": [
+        "cfe5f2dc-6030-5226-89fa-47d0381ec40d",
+        "394ec120-5b33-5888-96d0-025bab816a8d"
+      ],
+      "expected_state": {
+        "amount": "43.14",
+        "exists": false,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "DELETED"
+      },
+      "scenario_id": "payment_deleted-007",
+      "scenario_type": "PAYMENT_DELETED",
+      "transaction_id": "1a96b720-99df-5f21-9ac6-178ab4b761a8"
+    },
+    {
+      "account_id": 1240,
+      "customer_id": 7058,
+      "event_ids": [
+        "e9233d1b-adbf-5b7c-86c7-a75588e6490d",
+        "9728351e-6d6e-5f05-b2dd-8c644ada1466",
+        "c74b2bff-6295-5bb8-965b-41677f1905e0"
+      ],
+      "expected_state": {
+        "amount": "641.18",
+        "exists": true,
+        "ignored_event_ids": [
+          "c74b2bff-6295-5bb8-965b-41677f1905e0"
+        ],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "duplicate_delivery-007",
+      "scenario_type": "DUPLICATE_DELIVERY",
+      "transaction_id": "9c0ed736-9cd5-58e5-ab59-bbb61cb882dc"
+    },
+    {
+      "account_id": 8663,
+      "customer_id": 1,
+      "event_ids": [
+        "de71d5b2-b408-56d0-80ec-90d5d7364fd6",
+        "ce3ff282-3a93-58df-8710-b62d9dcd2288",
+        "96e8f270-6f46-537e-97d2-4fd2134bb784"
+      ],
+      "expected_state": {
+        "amount": "1000.45",
+        "exists": true,
+        "ignored_event_ids": [
+          "96e8f270-6f46-537e-97d2-4fd2134bb784"
+        ],
+        "last_event_sequence": 3,
+        "status": "UPDATED"
+      },
+      "scenario_id": "late_arriving_event-007",
+      "scenario_type": "LATE_ARRIVING_EVENT",
+      "transaction_id": "798670fc-a65a-58de-8cc9-6ea2f29a8736"
+    },
+    {
+      "account_id": 4163,
+      "customer_id": 11,
+      "event_ids": [
+        "5e1ff66a-6a28-5f11-ad67-8120f78c6a78"
+      ],
+      "expected_state": {
+        "amount": "543.70",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 1,
+        "status": "CREATED"
+      },
+      "scenario_id": "payment_created-008",
+      "scenario_type": "PAYMENT_CREATED",
+      "transaction_id": "be96ff47-440d-58b3-9b06-fcac1d2dc598"
+    },
+    {
+      "account_id": 13579,
+      "customer_id": 74,
+      "event_ids": [
+        "ba96747f-e18f-5493-a7e2-a90b09ea7e96",
+        "92584a48-5305-5f46-ba7f-86a86ca62db9"
+      ],
+      "expected_state": {
+        "amount": "755.78",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "payment_updated-008",
+      "scenario_type": "PAYMENT_UPDATED",
+      "transaction_id": "9d913b44-82e7-5c3e-ab23-815ecb5112fe"
+    },
+    {
+      "account_id": 10555,
+      "customer_id": 4,
+      "event_ids": [
+        "f7446384-2cc5-5421-b459-dc809941b945",
+        "bacbc2ec-16a6-5ef5-894d-66d914f5d40f"
+      ],
+      "expected_state": {
+        "amount": "989.96",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "REVERSED"
+      },
+      "scenario_id": "payment_reversed-008",
+      "scenario_type": "PAYMENT_REVERSED",
+      "transaction_id": "a65fcf1c-87df-5f7d-99d2-ae1605de1be6"
+    },
+    {
+      "account_id": 2683,
+      "customer_id": 118,
+      "event_ids": [
+        "9f3c4b27-6880-5c1c-92a8-55b0623852c1",
+        "4e1ac2ab-4390-5ae7-8231-fa7913c57179"
+      ],
+      "expected_state": {
+        "amount": "127.83",
+        "exists": false,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "DELETED"
+      },
+      "scenario_id": "payment_deleted-008",
+      "scenario_type": "PAYMENT_DELETED",
+      "transaction_id": "9801a0ad-b2ff-59af-adb1-752fb61e1d5f"
+    },
+    {
+      "account_id": 7373,
+      "customer_id": 13,
+      "event_ids": [
+        "fcfbcfb2-06af-59a0-b1fc-8591e577a433",
+        "9fe40490-6db8-584b-a82b-903a59a23458",
+        "f06eef33-b40a-559b-b8a9-8e96c7ef2663"
+      ],
+      "expected_state": {
+        "amount": "52.58",
+        "exists": true,
+        "ignored_event_ids": [
+          "f06eef33-b40a-559b-b8a9-8e96c7ef2663"
+        ],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "duplicate_delivery-008",
+      "scenario_type": "DUPLICATE_DELIVERY",
+      "transaction_id": "2cf67409-2661-5ebb-be22-54135d4834f5"
+    },
+    {
+      "account_id": 8992,
+      "customer_id": 196,
+      "event_ids": [
+        "422097a3-72d8-549e-8a6e-75e1902287b4",
+        "86c9c849-38aa-57c1-974a-a27a9cfa90fa",
+        "c0b38d5f-17fa-5e0f-8c05-a2dbca1baaba"
+      ],
+      "expected_state": {
+        "amount": "652.14",
+        "exists": true,
+        "ignored_event_ids": [
+          "c0b38d5f-17fa-5e0f-8c05-a2dbca1baaba"
+        ],
+        "last_event_sequence": 3,
+        "status": "UPDATED"
+      },
+      "scenario_id": "late_arriving_event-008",
+      "scenario_type": "LATE_ARRIVING_EVENT",
+      "transaction_id": "130653a3-c647-5348-850e-c88429e136c5"
+    },
+    {
+      "account_id": 12159,
+      "customer_id": 1,
+      "event_ids": [
+        "6a4540a2-e888-5578-a89d-c5781c0d8cb2"
+      ],
+      "expected_state": {
+        "amount": "282.66",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 1,
+        "status": "CREATED"
+      },
+      "scenario_id": "payment_created-009",
+      "scenario_type": "PAYMENT_CREATED",
+      "transaction_id": "b58f3020-6467-506f-99ff-6dbc758ae489"
+    },
+    {
+      "account_id": 5290,
+      "customer_id": 2583,
+      "event_ids": [
+        "eeba6ee0-745f-5ca8-99c0-f2f346ceb0dc",
+        "5dd45c49-b681-5891-9012-9f796eaea289"
+      ],
+      "expected_state": {
+        "amount": "738.38",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "payment_updated-009",
+      "scenario_type": "PAYMENT_UPDATED",
+      "transaction_id": "96926b4f-934e-5a50-ad3c-7e10426a322d"
+    },
+    {
+      "account_id": 3734,
+      "customer_id": 1,
+      "event_ids": [
+        "0b5711fc-6e7a-5e85-9a70-ae20cd0baa15",
+        "52b16846-619a-5466-9096-daaa065b962f"
+      ],
+      "expected_state": {
+        "amount": "477.92",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "REVERSED"
+      },
+      "scenario_id": "payment_reversed-009",
+      "scenario_type": "PAYMENT_REVERSED",
+      "transaction_id": "6840b3b3-c18a-5c44-8159-1e343a2963e6"
+    },
+    {
+      "account_id": 12966,
+      "customer_id": 1,
+      "event_ids": [
+        "dbaa238a-cc9e-57c5-b1c5-5994bba6ea8f",
+        "714db904-2226-52e6-a1e5-801908eb672f"
+      ],
+      "expected_state": {
+        "amount": "649.21",
+        "exists": false,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "DELETED"
+      },
+      "scenario_id": "payment_deleted-009",
+      "scenario_type": "PAYMENT_DELETED",
+      "transaction_id": "96d6f399-b0f1-5daa-a903-bdd661cee958"
+    },
+    {
+      "account_id": 4249,
+      "customer_id": 97,
+      "event_ids": [
+        "466e168b-f941-517b-8321-9a5483680f04",
+        "650aa63c-f66d-52b5-b81f-87bea7e73a2d",
+        "4c9331b0-5295-5a07-a445-0499e27a233c"
+      ],
+      "expected_state": {
+        "amount": "225.91",
+        "exists": true,
+        "ignored_event_ids": [
+          "4c9331b0-5295-5a07-a445-0499e27a233c"
+        ],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "duplicate_delivery-009",
+      "scenario_type": "DUPLICATE_DELIVERY",
+      "transaction_id": "c1569400-1f2f-5afb-834a-c654378f4fff"
+    },
+    {
+      "account_id": 9661,
+      "customer_id": 12,
+      "event_ids": [
+        "ddde130f-3da7-5c40-93f9-46d231d77ebd",
+        "e821cc93-84b0-5de7-81d9-c076f20b6748",
+        "8dabc20c-192d-5175-bb6d-739d46004995"
+      ],
+      "expected_state": {
+        "amount": "887.76",
+        "exists": true,
+        "ignored_event_ids": [
+          "8dabc20c-192d-5175-bb6d-739d46004995"
+        ],
+        "last_event_sequence": 3,
+        "status": "UPDATED"
+      },
+      "scenario_id": "late_arriving_event-009",
+      "scenario_type": "LATE_ARRIVING_EVENT",
+      "transaction_id": "1cb3d766-1690-53c1-8754-5db40af33ed5"
+    },
+    {
+      "account_id": 11031,
+      "customer_id": 108,
+      "event_ids": [
+        "fe842f19-daaf-5229-ad77-609a2b7687dc"
+      ],
+      "expected_state": {
+        "amount": "188.17",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 1,
+        "status": "CREATED"
+      },
+      "scenario_id": "payment_created-010",
+      "scenario_type": "PAYMENT_CREATED",
+      "transaction_id": "3d3c7329-eac6-5475-bc41-8303b6436217"
+    },
+    {
+      "account_id": 4335,
+      "customer_id": 1,
+      "event_ids": [
+        "0d6a23c0-851d-5721-848b-8027fc3d1d79",
+        "b873a7de-541e-5b44-9fa4-b6dd3674761c"
+      ],
+      "expected_state": {
+        "amount": "972.31",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "payment_updated-010",
+      "scenario_type": "PAYMENT_UPDATED",
+      "transaction_id": "bbbf0c3a-636a-5136-bb03-0f180f980d98"
+    },
+    {
+      "account_id": 4410,
+      "customer_id": 5252,
+      "event_ids": [
+        "31824761-ada7-5355-b627-2c3bc96b8d07",
+        "913015dd-92f2-5103-966f-f508f5c998eb"
+      ],
+      "expected_state": {
+        "amount": "614.19",
+        "exists": true,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "REVERSED"
+      },
+      "scenario_id": "payment_reversed-010",
+      "scenario_type": "PAYMENT_REVERSED",
+      "transaction_id": "b4ea6df4-e5f1-527b-9d25-d1b04b7c5bce"
+    },
+    {
+      "account_id": 5961,
+      "customer_id": 122,
+      "event_ids": [
+        "648dff3a-f103-5c09-ad4a-fc95289ae806",
+        "ce8f07b7-363e-5e37-9daa-9453f3a04bfc"
+      ],
+      "expected_state": {
+        "amount": "896.95",
+        "exists": false,
+        "ignored_event_ids": [],
+        "last_event_sequence": 2,
+        "status": "DELETED"
+      },
+      "scenario_id": "payment_deleted-010",
+      "scenario_type": "PAYMENT_DELETED",
+      "transaction_id": "294c2a11-1a97-5c03-830c-43fa17500ad4"
+    },
+    {
+      "account_id": 13192,
+      "customer_id": 41,
+      "event_ids": [
+        "4c1deef9-0c4b-546f-9bb1-e7cec247ffa8",
+        "f36585f5-214b-5b99-9013-41538708c40c",
+        "239a74b6-1a9c-5bd8-908d-d5d4cdc33bb7"
+      ],
+      "expected_state": {
+        "amount": "432.61",
+        "exists": true,
+        "ignored_event_ids": [
+          "239a74b6-1a9c-5bd8-908d-d5d4cdc33bb7"
+        ],
+        "last_event_sequence": 2,
+        "status": "UPDATED"
+      },
+      "scenario_id": "duplicate_delivery-010",
+      "scenario_type": "DUPLICATE_DELIVERY",
+      "transaction_id": "4a20ef73-383a-56a8-8c69-e383b322158b"
+    },
+    {
+      "account_id": 9430,
+      "customer_id": 347,
+      "event_ids": [
+        "740f2e94-b4c1-5bb1-b612-0fc74da5b380",
+        "e462083c-3522-52c6-8ef0-e8d1875bd9a1",
+        "ec88d31a-b9c1-56e0-8a64-7b0b637fbff1"
+      ],
+      "expected_state": {
+        "amount": "54.06",
+        "exists": true,
+        "ignored_event_ids": [
+          "ec88d31a-b9c1-56e0-8a64-7b0b637fbff1"
+        ],
+        "last_event_sequence": 3,
+        "status": "UPDATED"
+      },
+      "scenario_id": "late_arriving_event-010",
+      "scenario_type": "LATE_ARRIVING_EVENT",
+      "transaction_id": "aa2c1b3e-51a8-5a3e-b618-3e9f92e83e48"
+    }
+  ],
+  "generator_seed": 20261124,
+  "operation_counts": {
+    "DUPLICATE_DELIVERY": 10,
+    "LATE_ARRIVING_EVENT": 10,
+    "PAYMENT_CREATED": 60,
+    "PAYMENT_DELETED": 10,
+    "PAYMENT_REVERSED": 10,
+    "PAYMENT_UPDATED": 30
+  },
+  "scenario_count": 60,
+  "schema_version": "1.0.0",
+  "sequence_policy": {
+    "duplicate_delivery": "reuses the target sequence and is ignored",
+    "late_arriving_event": "arrives after a higher sequence and is ignored",
+    "normal": "strictly increasing per transaction"
+  }
+}

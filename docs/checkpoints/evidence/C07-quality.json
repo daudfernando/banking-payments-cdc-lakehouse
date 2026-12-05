@@ -1,0 +1,53 @@
+{
+  "boundary": "SQL Shed source snapshot and C03 synthetic CDC state are separate",
+  "cdc_current_count": 60,
+  "cdc_expected_states_checked": 60,
+  "cdc_fixture_hash": "000432acb0fa84be811020a4391bb0b799689af8c85d7b2e6e088f1e9e94563b",
+  "cdc_history_count": 130,
+  "cdc_out_of_order_ignored": 10,
+  "cdc_quarantine_count": 6,
+  "cdc_received": 136,
+  "cdc_rerun_new_history": 0,
+  "cdc_rerun_state_changes": 0,
+  "cdc_technical_duplicates_ignored": 10,
+  "cdc_tombstone_count": 10,
+  "direction_counts": {
+    "credit": 63639,
+    "debit": 256361
+  },
+  "environment": "local_windows_pyarrow_pandas_reference_model",
+  "null_merchant_count": 124545,
+  "observed_at_utc": "2026-11-29T06:37:58.422906+00:00",
+  "projected_currency_net_cents": {
+    "EUR": 559501554,
+    "GBP": 2589607476,
+    "USD": 973418398
+  },
+  "source_counts": {
+    "accounts": 14000,
+    "branches": 40,
+    "customers": 9000,
+    "merchants": 800,
+    "transactions": 320000
+  },
+  "source_currency_net_cents": {
+    "EUR": 559501554,
+    "GBP": 2589607476,
+    "USD": 973418398
+  },
+  "source_hashes": {
+    "accounts": "2dbedf82d9641d41230a50a1bc411ddc8ff461bc36f1ece1f9ca318edb16f430",
+    "branches": "1752a2f91262f08e259e0d1d09ccc81f6840948317299b32d3722040276ea55c",
+    "customers": "a7a3f65815e2eccf4ca69c411e8416769a3dedd9ecce50fad5b24dd0b666c35d",
+    "merchants": "34b74c8fe01dc21d2ccad27ab9ed9aeea456316b9444156c221bcc9ef0d7a82f",
+    "transactions": "3c6209aa38de249a387b8a591ba06c17eb08241e7bdd6939f92bc20ca6a6b1e8"
+  },
+  "source_technical_duplicate_ids": 0,
+  "status": "LOCAL_RELIABILITY_PASS",
+  "suspected_card_adjacent_pairs_review_only": 535,
+  "unexplained_local_residual_cents": {
+    "EUR": 0,
+    "GBP": 0,
+    "USD": 0
+  }
+}
